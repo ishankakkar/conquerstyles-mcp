@@ -3,8 +3,25 @@
   "name": "com.conquerstyles/mcp",
   "title": "ConquerStyles",
   "description": "Ready-made site kits and design pieces your AI can find, get and restyle to one consistent style.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://conquerstyles.com/docs/connect-mcp/",
-  "icons": [{ "src": "https://conquerstyles.com/brand/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
-  "remotes": [{ "type": "streamable-http", "url": "https://mcp.conquerstyles.com/mcp" }]
+  "icons": [
+    {
+      "src": "https://conquerstyles.com/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.conquerstyles.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ishankakkar/conquerstyles-mcp",
+    "source": "github"
+  }
 }
