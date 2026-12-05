@@ -3,7 +3,7 @@
   "name": "com.conquerstyles/mcp",
   "title": "ConquerStyles",
   "description": "Ready-made site kits and design pieces your AI can find, get and restyle to one consistent style.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://conquerstyles.com/docs/connect-mcp/",
   "icons": [
     {
@@ -18,6 +18,10 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.conquerstyles.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.conquerstyles.com/public"
     }
   ],
   "repository": {
