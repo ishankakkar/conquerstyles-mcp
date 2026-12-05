@@ -1,0 +1,10 @@
+{
+  "name": "conquerstyles",
+  "version": "1.0.0",
+  "description": "Find, get and restyle 2,000+ premium web pieces and 16 complete site kits to one saved style.",
+  "mcpServers": {
+    "conquerstyles": {
+      "httpUrl": "https://mcp.conquerstyles.com/mcp"
+    }
+  }
+}
