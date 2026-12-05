@@ -48,3 +48,5 @@ Full steps for every client: https://conquerstyles.com/docs/connect-mcp/
 ## Support
 
 support@conquerstyles.com · Published by BuyLifetimeApps
+
+The files in this repository (README, server.json, glama.json) are MIT licensed. The ConquerStyles service and catalog are not part of this repository.
