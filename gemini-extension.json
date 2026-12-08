@@ -1,7 +1,7 @@
 {
   "name": "conquerstyles",
-  "version": "1.0.0",
-  "description": "Find, get and restyle 2,000+ premium web pieces and 16 complete site kits to one saved style.",
+  "version": "1.1.0",
+  "description": "One consistent style across everything your AI makes: find, get and restyle 2,000+ pieces and site and app kits, self-check pages, launch and measure sites.",
   "mcpServers": {
     "conquerstyles": {
       "httpUrl": "https://mcp.conquerstyles.com/mcp"
