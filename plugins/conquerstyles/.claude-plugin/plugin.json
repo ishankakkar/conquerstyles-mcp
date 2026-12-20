@@ -15,5 +15,10 @@
     "mcp"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://conquerstyles.com/legal/privacy/"
+  "privacyPolicyUrl": "https://conquerstyles.com/legal/privacy/",
+  "displayName": "ConquerStyles",
+  "supportUrl": "https://conquerstyles.com/support/",
+  "repository": "https://github.com/ishankakkar/conquerstyles-mcp",
+  "documentationUrl": "https://conquerstyles.com/docs/getting-started/",
+  "termsOfServiceUrl": "https://conquerstyles.com/legal/terms/"
 }
