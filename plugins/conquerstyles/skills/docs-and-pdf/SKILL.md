@@ -14,7 +14,7 @@ Documents that look like the same company as the site: same colours, faces and s
 ## Steps
 1. Pick the style: `list_styles` (or `client`), then `get_style`. No style yet: `style-from-site-or-file` or `brand-kit` first.
 2. Pick the route:
-   - Word: `export_style` with `id` and `kind` office. It returns download links for Word templates and starters (.dotx and .docx). Use the template's styles (Title, Heading 1 to 3, Body, Caption, Table); do not format by hand. It needs a style saved in a workspace; if the reply says it does not apply, use the tokens route.
+   - Word: `export_style` with `id` and `kind` office. It returns links to Word templates and starters (.dotx and .docx). Use the template's styles (Title, Heading 1 to 3, Body, Caption, Table); do not format by hand. It needs a style saved in a workspace; if the reply says it does not apply, use the tokens route.
    - PDF: write the document as HTML with print CSS (page size and margins, page numbers, no break inside a table row, a heading never last on a page), take the style's tokens from `export_style` with `kind` dtcg or design-md, and print it to PDF.
    - Tokens route for any other tool (Google Docs, Pages): `get_style`, then map roles to the tool's styles. No tool exports those; do not invent one.
 3. Structure first: a title, a short summary at the top, headings that say what the section decides, then detail. A one-pager has one message and one action.

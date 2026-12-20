@@ -21,7 +21,7 @@ Visuals in the same colours and faces as everything else, that show the numbers 
    - Show the source and the date under the chart, and units on the axis.
    - Same scale on charts that are compared. Label the end values; no truncated axes without a break mark.
    - Say when data is a sample, an estimate or has gaps.
-5. Build with the right tool for the output: inline SVG or a chart library for HTML pages, with the style's tokens from `get_style` (or `export_style` with `kind` dtcg for a token file); an image export for decks and documents. No tool here draws charts; do not invent one.
+5. Build with the right tool for the output: inline SVG or a chart library for HTML pages, with the style's values from `get_style` (or `export_style` with `kind` dtcg for a file of the style's values); an image export for decks and documents. No tool here draws charts; do not invent one.
 6. Diagrams: Mermaid or SVG with the style's colours and faces set in the theme variables. At most seven boxes per level; arrows have one direction; one colour for the path that matters; labels in plain words. If it needs more, split it in two.
 7. The title says the finding ("Sales doubled in 2025"), not the topic. Run `anti-slop` on the finished figure.
 

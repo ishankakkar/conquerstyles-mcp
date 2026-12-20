@@ -14,7 +14,7 @@ One deck with the same colours, faces and spacing as the user's site and documen
 ## Steps
 1. Pick the style: `list_styles` (or `client`), then `get_style`. No style yet: `style-from-site-or-file` or `brand-kit` first.
 2. Pick the format with the user:
-   - PowerPoint or Google Slides: `export_style` with `id` and `kind` office. It returns download links for a PowerPoint template and a pitch deck that imports into Google Slides. It works for a style saved in a workspace; if the reply says it does not apply, use the tokens route below.
+   - PowerPoint or Google Slides: `export_style` with `id` and `kind` office. It returns links to a PowerPoint template and a pitch deck that imports into Google Slides. It works for a style saved in a workspace; if the reply says it does not apply, use the tokens route below.
    - Keynote: build the PowerPoint file and open it in Keynote (Keynote imports .pptx). There is no direct Keynote export.
    - HTML slides (reveal.js, Slidev): `export_style` with `id` and `kind` design-md, or dtcg, and set the theme's CSS variables from the tokens.
    - Tokens route for any other tool: `get_style`, then use its colours, faces, sizes and spacing by role (ground, ink, accent, display face, body face). No tool exports a deck for these; do not invent one.

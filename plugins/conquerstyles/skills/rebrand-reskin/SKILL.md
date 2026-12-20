@@ -21,7 +21,7 @@ Keep the structure and the motion. Change colours, fonts, logo and copy. Strip o
 
 ## Self-check loop
 1. `check_changes` with the new `html` and `css` (or `files`), the old version as `baseline_html` and `baseline_css` (or `baseline_files`), and `style_id`.
-2. Fix each new problem and each drift item it lists (a value not in the style's tokens: use the nearest token it names).
+2. Fix each new problem and each drift item it lists (a value not in the style: use the nearest style value it names).
 3. `check_changes` again with `baseline_id` set to the last `check_id`. Repeat until there are no new problems and no open drift.
 4. Compare with the old version: nothing should have moved, vanished or stopped animating.
 

@@ -15,7 +15,7 @@ Turn an existing look into a saved style, so everything the AI makes next shares
 Ask once if unclear: is this the user's own (or their client's) look to keep exactly, or a look to follow? That sets `is_own_brand`.
 
 From a site:
-1. `crawl_design` with `url` (starts with https://), and `max_pages` if the user wants fewer. It returns an id.
+1. `crawl_design` with `url` (a full web address), and `max_pages` if the user wants fewer. It returns an id.
 2. `crawl_status` with `id` until it is done.
 3. `style_from_site` with `crawl_id`, `name` and `is_own_brand`. `false` (the default) follows the look without copying brand assets or exact fonts; `true` keeps the exact values.
 
