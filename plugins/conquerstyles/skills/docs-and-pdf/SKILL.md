@@ -32,4 +32,4 @@ Documents that look like the same company as the site: same colours, faces and s
 ## Tell the user
 - Which files they have and how to edit them.
 - What is a placeholder.
-- That fonts must be installed on the machine that edits the Word file.
+- That the fonts need to be on the computer that edits the Word file.
