@@ -20,5 +20,6 @@
   "supportUrl": "https://conquerstyles.com/support/",
   "repository": "https://github.com/ishankakkar/conquerstyles-mcp",
   "documentationUrl": "https://conquerstyles.com/docs/getting-started/",
-  "termsOfServiceUrl": "https://conquerstyles.com/legal/terms/"
+  "termsOfServiceUrl": "https://conquerstyles.com/legal/terms/",
+  "license": "MIT"
 }

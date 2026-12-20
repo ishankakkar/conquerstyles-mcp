@@ -5,11 +5,11 @@ description: Use when a static or hosted site needs a working contact, newslette
 
 # Forms, analytics and A/B tests
 
-These tools need the user's own ConquerStyles key or sign-in. If a call is refused for that, tell the user to sign in and stop.
+These tools need the user to be signed in to ConquerStyles. If a call is refused for that, tell the user to sign in and stop.
 
 ## Forms
 1. `forms` with `action` list. Reuse a form that already fits.
-2. Create: `forms` with `action` create, `kind` (contact, newsletter, waitlist, generic), `name`, `allowed_origins` (the site's address), `success_message`. Add `turnstile_secret` only if the user supplies one.
+2. Create: `forms` with `action` create, `kind` (contact, newsletter, waitlist, generic), `name`, `allowed_origins` (the site's address), `success_message`. Never ask for or pass any other service's key. If the user wants Cloudflare Turnstile spam protection, they add it themselves in the form's settings in the ConquerStyles app.
 3. Wire it: `forms` with `action` get and `form_id`. Follow the attribute it names (data-endpoint on a data-cs-form form, or action on the form marked data-cs-slot="form.action") or use its ready HTML form.
 4. Test with one real submission, then read it with `form_submissions` (`form_id`, `action` read). Use `status` spam to see held-back posts. `action` export gives CSV.
 5. Self-check: if nothing arrives, check `allowed_origins` matches the page address, fix with `forms` `action` update, resubmit, read again.

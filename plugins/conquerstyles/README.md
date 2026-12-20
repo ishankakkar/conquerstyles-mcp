@@ -14,11 +14,15 @@ One consistent style across everything your AI makes. This plugin connects Claud
 - **anti-slop**: strip generic AI design tells
 - **decks-in-my-style**, **docs-and-pdf**, **social-and-ads**, **email-in-my-style**, **charts-and-diagrams**: everything else in the same style
 
+## Keys and sign-in
+- You sign in to ConquerStyles in your browser (OAuth) when Claude first connects. Claude never sees your password, and the plugin stores no keys.
+- The plugin never asks for, reads or passes a key or secret for any other service. Settings that need another service's key (such as Cloudflare Turnstile for forms) are entered by you in the ConquerStyles app, not through Claude.
+
 ## Where data goes
 - **ConquerStyles MCP** (mcp.conquerstyles.com): your requests, the styles and items you save, and usage records for your account. See the privacy policy on conquerstyles.com.
 - **Your own accounts on other services**, only when you ask for that skill's output there, using your own sign-in on those services:
-  - shopify-theme: the theme is sent to **your Shopify store**;
-  - wordpress-theme: the theme or pieces go to **your WordPress site**;
+  - shopify-theme: you add the theme files to **your Shopify store** yourself;
+  - wordpress-theme: you add the theme or pieces to **your WordPress site** yourself;
   - figma-framer-webflow: style tokens are imported into **your Figma, Framer or Webflow** project;
   - decks-in-my-style, docs-and-pdf, social-and-ads: output can be opened in **Google Slides, Google Docs or Canva** if you choose to.
 - **Analytics** (forms-analytics-abtests): the analytics snippet you add to your own site sends privacy-friendly page-view counts (no cookies, no personal profiles) to ConquerStyles.
