@@ -1,6 +1,6 @@
 ---
 name: figma-framer-webflow
-description: Use when the user wants their saved style in Figma, Framer or Webflow: Figma variables and styles, Framer colour and text styles, or Webflow variables and utility classes. Also for a paste-in version of the style for Framer's AI. Uses export_style.
+description: "Use when the user wants their saved style in Figma, Framer or Webflow: Figma variables and styles, Framer colour and text styles, or Webflow variables and utility classes. Also for a paste-in version of the style for Framer's AI. Uses export_style."
 ---
 
 # Figma, Framer, Webflow

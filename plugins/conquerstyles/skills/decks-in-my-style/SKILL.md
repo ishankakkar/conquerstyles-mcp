@@ -1,6 +1,6 @@
 ---
 name: decks-in-my-style
-description: Make a presentation deck in the user's saved style: PowerPoint, Google Slides, Keynote, or HTML slides (reveal.js, Slidev). Use when asked for slides, a pitch deck, a talk, a proposal deck or a presentation that should match the brand.
+description: "Make a presentation deck in the user's saved style: PowerPoint, Google Slides, Keynote, or HTML slides (reveal.js, Slidev). Use when asked for slides, a pitch deck, a talk, a proposal deck or a presentation that should match the brand."
 ---
 
 # Decks in my style

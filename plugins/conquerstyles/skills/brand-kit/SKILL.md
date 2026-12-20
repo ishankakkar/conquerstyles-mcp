@@ -1,6 +1,6 @@
 ---
 name: brand-kit
-description: Make a brand for someone who has none yet, or a fresh look for a new project or client: palette, type pairing and a wordmark, saved as a style. Use when asked for a logo, brand colours, a brand identity, or when the user says they have no brand.
+description: "Make a brand for someone who has none yet, or a fresh look for a new project or client: palette, type pairing and a wordmark, saved as a style. Use when asked for a logo, brand colours, a brand identity, or when the user says they have no brand."
 ---
 
 # Brand kit
