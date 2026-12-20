@@ -27,6 +27,7 @@ This repository holds the public connection details (this README, `server.json`,
 
 ## Contents
 
+- [Claude plugin (skills)](#claude-plugin-skills)
 - [What it covers](#what-it-covers)
 - [Connect your AI](#connect-your-ai)
 - [Tools](#tools)
@@ -469,3 +470,14 @@ New pieces and kits arrive in weekly drops. Ask your AI to run `whats_new`, or s
 support@conquerstyles.com · https://conquerstyles.com · Published by BuyLifetimeApps
 
 The files in this repository (README, `server.json`, `gemini-extension.json`, `glama.json`) are MIT licensed. The ConquerStyles service and catalog are not part of this repository.
+## Claude plugin (skills)
+
+This repository is also a Claude Code plugin marketplace. The plugin adds the ConquerStyles MCP connection plus 16 skills (build in your style, take a style from a site or file, re-skin, content, brand, launch checks, WordPress, Shopify, Figma/Framer/Webflow, forms and analytics, anti-slop, decks, docs, social, email, charts).
+
+```
+/plugin marketplace add ishankakkar/conquerstyles-mcp
+/plugin install conquerstyles@conquerstyles
+```
+
+Details: [plugins/conquerstyles](plugins/conquerstyles/).
+

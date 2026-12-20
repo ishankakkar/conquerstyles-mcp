@@ -1,0 +1,8 @@
+{
+  "name": "conquerstyles",
+  "description": "One consistent style across everything your AI makes: build pages from finished pieces and kits, take a style from a site or file, re-skin, edit site content, and make a brand. Connects to the ConquerStyles MCP.",
+  "version": "0.1.0",
+  "author": { "name": "BuyLifetimeApps" },
+  "homepage": "https://conquerstyles.com",
+  "keywords": ["design", "style", "design-system", "brand", "web", "mcp"]
+}

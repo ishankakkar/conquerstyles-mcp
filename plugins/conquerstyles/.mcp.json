@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "conquerstyles": {
+      "type": "http",
+      "url": "https://mcp.conquerstyles.com/mcp"
+    }
+  }
+}
