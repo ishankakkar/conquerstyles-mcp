@@ -1,6 +1,6 @@
 # Shopify CLI steps
 
-Install: `npm install -g @shopify/cli` (Node 18 or newer).
+These steps need the Shopify CLI on the user's computer. If it is not there, say so and use the zip upload route at the end instead.
 
 From the theme folder:
 - Preview on a store: `shopify theme dev --store <store>.myshopify.com`
