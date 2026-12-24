@@ -1,24 +1,15 @@
 {
   "name": "conquerstyles",
   "description": "ConquerStyles: one consistent style across everything your AI makes.",
-  "owner": {
-    "name": "BuyLifetimeApps"
-  },
+  "owner": { "name": "BuyLifetimeApps" },
   "plugins": [
     {
       "name": "conquerstyles",
       "source": "./plugins/conquerstyles",
-      "description": "Skills and the ConquerStyles MCP: build in one style, save a style from your own code or a look you show, re-skin, edit content, make a brand, launch and measure.",
-      "author": {
-        "name": "BuyLifetimeApps"
-      },
+      "description": "Skills and the ConquerStyles MCP: build in one style, take a style from a site or file, re-skin, edit content, make a brand.",
+      "author": { "name": "BuyLifetimeApps" },
       "homepage": "https://conquerstyles.com",
-      "keywords": [
-        "design",
-        "style",
-        "brand",
-        "mcp"
-      ]
+      "keywords": ["design", "style", "brand", "mcp"]
     }
   ]
 }
