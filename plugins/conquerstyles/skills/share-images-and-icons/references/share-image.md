@@ -1,6 +1,6 @@
 # Share image and icon files
 
-Colours and faces come from `get_style`; the words come from the page.
+Colours and faces come from `get_style`; the words come from the page. A file is given here by its name and its ending: "favicon, ending svg" is a file named favicon, then a dot, then svg.
 
 ## Three layouts
 All are 1200 x 630 with 72 px clear on every side. Use the same layout for pages of the same kind.
@@ -24,8 +24,8 @@ Write one HTML page that holds only the card, and give it these values:
 
 A short title: step the size up to 120 px while it stays within three lines. A longer one: step it down (84, 72, 64); never below 64. Take the screenshot only after the page says its fonts are ready.
 
-## favicon.ico
-An `.ico` file can hold a finished PNG. If the project already has a tool that writes one, use it. Otherwise write the file yourself: 22 bytes, then the whole 48 x 48 PNG.
+## The favicon in ICO form
+An ICO file can hold a finished PNG. If the project already has a tool that writes one, use it. Otherwise write the file yourself: 22 bytes, then the whole 48 x 48 PNG.
 
 | Bytes | Value | Meaning |
 |---|---|---|
@@ -35,51 +35,51 @@ An `.ico` file can hold a finished PNG. If the project already has a tool that w
 | 15 to 18 | the PNG's length | four bytes, smallest first |
 | 19 to 22 | 22 0 0 0 | where the PNG starts |
 
-If you can write no binary file at all, leave the `.ico` and its head tag out: the SVG and the PNG icons cover today's browsers.
+If you can write no binary file at all, leave the ICO file and its head tag out: the SVG and the PNG icons cover today's browsers.
 
-## Next.js (app router)
-A file named `opengraph-image.tsx` in the `app` folder is the site's default; the same file in a page's folder gives that page its own.
+## NextJS (app router)
+A file named `opengraph-image`, ending tsx, in the `app` folder is the site's default; the same file in a page's folder gives that page its own.
 
-1. Import `ImageResponse` from `next/og`, and `readFile` from Node's own file module.
-2. Export three constants: `size` with width 1200 and height 630, `contentType` with the value image/png, and `alt` with the page's title.
-3. The default export is an async function. It reads the display face from the project, for example from `public/og-fonts`, and returns a new `ImageResponse` of two things: the card as JSX, and the options.
+1. Import `ImageResponse` from the part of the next package that is named og (next, a slash, og), and `readFile` from Node's own file module.
+2. Export three constants: `size` with width 1200 and height 630, `contentType` with the media type of a PNG (image, a slash, png), and `alt` with the page's title.
+3. The default export is an async function. It reads the display face from the project, for example from a folder named og-fonts in the public one, and returns a new `ImageResponse` of two things: the card as JSX, and the options.
 4. The card is one outer `div` as wide and high as the picture, with the values of the table above written as inline styles, and two inner ones: the title, and the row with the site's name and the domain.
 5. The options are the `size` and a `fonts` list with one entry: `name`, `data` (what was read), `weight` 700 and `style` normal. The card's `fontFamily` is that name.
 
 What this renderer needs:
 - Every element with more than one child has `display` set to flex. No grid, and no CSS variables, so write the colours out.
-- The font file is `.ttf`, `.otf` or `.woff`. ConquerStyles pieces bring `.woff2`, which it cannot read. Take the same family's `.ttf` from where the family is published (for a free family, its page on Google Fonts or its own project), and keep beside it the text that says how it may be used. If the family is the user's own, ask them for the file. With no file at hand, leave `fonts` out and say the picture uses a stand-in face.
-- The path is read from the project's root while the site is built. For a picture drawn at each request, build the full path the way Next.js's own page on this file shows.
+- The font file is a TTF, OTF or WOFF. ConquerStyles pieces bring WOFF2, which it cannot read. Take the same family's TTF from where the family is published (for a free family, its page on Google Fonts or its own project), and keep beside it the text that says how it may be used. If the family is the user's own, ask them for the file. With no file at hand, leave `fonts` out and say the picture uses a stand-in face.
+- The path is read from the project's root while the site is built. For a picture drawn at each request, build the full path the way the NextJS page on this file shows.
 
 ## Head tags
-Every page's head holds these, each as a `meta` element with `property` (or `name` for the last two) and `content`:
+Every page's head holds the Open Graph tags, each as a `meta` element with `property` and `content`. The property is made of og, a colon, and the word in the table; where the table gives two words, a second colon stands between them, with no space anywhere.
 
-| Name | Content |
+| After og and the colon | Content |
 |---|---|
-| `og:title` | the page's title |
-| `og:description` | one short line |
-| `og:image` | the picture's full address, encrypted and with the domain in it |
-| `og:image:width` | 1200 |
-| `og:image:height` | 630 |
-| `og:image:alt` | what the picture says |
-| `twitter:card` | summary_large_image |
-| `theme-color` | the ground |
+| title | the page's title |
+| description | one short line |
+| image | the picture's full address, encrypted and with the domain in it |
+| image, width | 1200 |
+| image, height | 630 |
+| image, alt | what the picture says |
 
 One more of the same family holds the page's own full address.
 
+Two more `meta` elements have `name` in place of `property`: the one named twitter, a colon, card, with the content summary_large_image; and `theme-color`, with the ground.
+
 And four `link` elements, each with `rel` and `href`:
 
-| `rel` | `href` | Also |
+| `rel` | `href`: the file, with a slash in front | Also |
 |---|---|---|
-| icon | `/favicon.ico` | `sizes` 48x48 |
-| icon | `/favicon.svg` | `type` image/svg+xml |
-| apple-touch-icon | `/apple-touch-icon.png` | |
-| manifest | `/site.webmanifest` | |
+| icon | favicon, ending ico | `sizes` 48x48 |
+| icon | favicon, ending svg | `type`: the media type of an SVG (image, a slash, svg+xml) |
+| apple-touch-icon | apple-touch-icon, ending png | |
+| manifest | site, ending webmanifest | |
 
-Next.js writes the `og:image` tags itself when `opengraph-image.tsx` is used; set `metadataBase` so the address is a full one.
+NextJS writes the tags of the image itself when the `opengraph-image` file is used; set `metadataBase` so the address is a full one.
 
-## site.webmanifest
-A JSON object with these fields:
+## The web manifest
+The file is named site, ending webmanifest. It holds a JSON object with these fields:
 
 | Field | Value |
 |---|---|
@@ -89,4 +89,4 @@ A JSON object with these fields:
 | `display` | standalone |
 | `background_color` | the ground |
 | `theme_color` | the ground |
-| `icons` | a list of three, each with `src`, `sizes` and `type` image/png: `/icon-192.png` at 192x192, `/icon-512.png` at 512x512, and `/icon-maskable-512.png` at 512x512 with `purpose` maskable |
+| `icons` | a list of three, each with `src` (a slash and the file), `sizes` and `type` (the media type of a PNG): icon-192 at 192x192, icon-512 at 512x512, and icon-maskable-512 at 512x512 with `purpose` maskable; all end in png |

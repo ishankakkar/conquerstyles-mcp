@@ -16,7 +16,7 @@ Turn an existing look into a saved style, so everything the AI makes next shares
 First settle whose look it is. Ask once if unclear: is this the user's own (or their client's) look to keep exactly, or a look to follow? Send the answer as `is_own_brand` in every call below: true keeps the exact values, false follows the look without copying brand assets or exact fonts. Always send it, because the tools do not share one default.
 
 From code:
-1. Find the files that set colours, fonts and corners: the main stylesheet (CSS variables, a Tailwind theme block), the Tailwind theme file, a component library's theme file (MUI, Chakra, Mantine, shadcn/ui), the file that loads the fonts. Never send files that hold keys, passwords or customer data.
+1. Find the files that set colours, fonts and corners: the main stylesheet (CSS variables, a Tailwind theme block), the Tailwind theme file, a component library's theme file (MUI, Chakra, Mantine, shadcn), the file that loads the fonts. Never send files that hold keys, passwords or customer data.
 2. `style_from_code` with `files` (a list of path and text), `name`, `is_own_brand`, and `save` false. Nothing is saved yet; the reply says which name in the code each role was read from, and what it could not tell.
 3. Compare `read_as` with how the site looks: page background, text, the button colour, headings, body text. If a role is wrong, send `roles` with the right name or value, for example accent set to the name of the brand colour in the code.
 4. Call it again without `save` to keep the style.
@@ -33,7 +33,7 @@ From a file or pictures:
 By eye, which always works:
 1. Note the page background, the cards, the text, the softer text, the lines, the button colour and the text on it, the corner radius, and the two typefaces (headings and body). Take each colour from the picture itself if you can measure it.
 2. Write them as a short stylesheet: one `:root` block with variables named background, card, foreground, muted-foreground, border, primary, primary-foreground, radius, font-display and font-body.
-3. Send that text to `style_from_code` as one file, for example `look.css`, with `name`, `is_own_brand` and `save` false. Check `read_as`, then call again without `save`.
+3. Send that text to `style_from_code` as one file whose name ends in css, with `name`, `is_own_brand` and `save` false. Check `read_as`, then call again without `save`.
 4. Tell the user the values were read by eye.
 
 Afterwards:

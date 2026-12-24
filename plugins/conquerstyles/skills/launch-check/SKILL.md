@@ -24,8 +24,8 @@ Advice, never a gate: report findings, fix what is fixable, let the user decide 
 ## The check by hand
 1. `check_page` with each main page's `html` and `css`, and `facts` (the copy the user gave you).
 2. Every page has its own title (about 60 characters) and description (about 155), one main heading, and a language set.
-3. `og:image` is a full address, encrypted and with the domain in it, and it opens. The tab icon and the phone's home screen icon open too.
-4. `robots.txt` lets search engines in, and the sitemap it names opens and lists the real pages.
+3. The share picture's tag (the Open Graph one for the image) holds a full address, encrypted and with the domain in it, and it opens. The tab icon and the phone's home screen icon open too.
+4. The robots file (the text file named robots at the root of the site) lets search engines in, and the sitemap it names opens and lists the real pages.
 5. A made-up address gives a real 404 page with a way back, not a blank page and not the front page.
 6. At 390 px wide: no sideways scroll, text at least 16 px, buttons at least 44 px tall.
 7. Every link on the main pages opens. Forms send, and say so.

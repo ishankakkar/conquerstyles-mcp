@@ -18,7 +18,7 @@ Two real paths exist. Choose by what the user has.
 5. Give the user the zip. Adding it to their site is their step, in their WordPress dashboard; switching the site to it is their decision.
 6. Contact form: create the endpoint with `forms` and paste it into the form's data-endpoint (see the forms-analytics-abtests skill). Other way, without `forms`: use the form block or form plugin the site already has, in the theme's colours.
 
-Other way, when the zip cannot be made or you cannot write files: the user can get the WordPress file of the same item in the ConquerStyles app. When the item cannot be taken at all, bring the style into the theme the site already has: put the colours, faces and radius from `get_style` into its `theme.json` (palette, font families, corner radius), and build the pages from the site's own blocks.
+Other way, when the zip cannot be made or you cannot write files: the user can get the WordPress file of the same item in the ConquerStyles app. When the item cannot be taken at all, bring the style into the theme the site already has: put the colours, faces and radius from `get_style` into the theme's own JSON file, the one named theme at its top (palette, font families, corner radius), and build the pages from the site's own blocks.
 
 ## Self-check loop
 1. Open the site at phone and desktop width.
