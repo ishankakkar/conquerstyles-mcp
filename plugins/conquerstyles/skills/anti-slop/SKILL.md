@@ -12,10 +12,10 @@ Remove the marks that make AI work look generic, and keep the saved style's own 
 - The user says it looks generic, templated, "AI-made" or flat.
 
 ## Steps
-1. Read the style: `list_styles` (or `client`), then `get_style`. Read its `avoid` list and the checklist in `style_md`. If the user has said they want or do not want eyebrow labels, italic accents or pill badges, keep to that.
+1. Read the style: `list_styles` (or `client`), then `get_style`. Note which tells the style switches on or off (eyebrow labels, italic accents, pill badges). A switch that is off stays off; one that is on stays on.
 2. Go through the self-check below on the draft. List each hit with where it is.
 3. Fix each hit with the style's own values (its colours, faces, spacing, radius), not a new invention. Change only what the list names.
-4. For a web page, run `check_page` with `html`, `css` and `facts`; for a change to an existing site, `check_changes` with the new `html` and `css`, the old page as `baseline_html` and `baseline_css`, and `style_id`. For a generated picture, compare it by eye with the style's colours; use `check_image` (one picture a call, as `b64`, with `style_id`) only when the style itself was made from a picture.
+4. For a web page, run `check_page` with `html`, `css` and `facts`; for a change to an existing site, `check_changes` with `style_id`. For a generated image, `check_image` with `style_id` and the image.
 5. Run the list again on the fixed draft.
 
 ## Self-check loop

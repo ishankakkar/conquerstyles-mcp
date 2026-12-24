@@ -1,11 +1,10 @@
 {
   "name": "conquerstyles",
-  "version": "1.2.2",
-  "description": "One consistent style across everything your AI makes: build pages from finished pieces and kits, save a style from your own code or a look you show, re-skin, edit site content, make a brand, launch and measure. Connects to the ConquerStyles MCP.",
+  "version": "1.1.0",
+  "description": "One consistent style across everything your AI makes: find, get and restyle 2,000+ pieces and site and app kits, self-check pages, launch and measure sites.",
   "mcpServers": {
     "conquerstyles": {
       "httpUrl": "https://mcp.conquerstyles.com/mcp"
     }
-  },
-  "contextFileName": "GEMINI.md"
+  }
 }
