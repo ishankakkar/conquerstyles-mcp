@@ -1,7 +1,7 @@
 {
   "name": "conquerstyles",
   "description": "One consistent style across everything your AI makes: build pages from finished pieces and kits, save a style from your own code or a look you show, re-skin, edit site content, make a brand, launch and measure. Connects to the ConquerStyles MCP.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": {
     "name": "BuyLifetimeApps"
   },
@@ -14,7 +14,6 @@
     "web",
     "mcp"
   ],
-  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://conquerstyles.com/legal/privacy/",
   "displayName": "ConquerStyles",
   "supportUrl": "https://conquerstyles.com/support/",
