@@ -1,10 +1,11 @@
 {
   "name": "conquerstyles",
   "description": "One consistent style across everything your AI makes: build pages from finished pieces and kits, take a style from a site or file, re-skin, edit site content, and make a brand. Connects to the ConquerStyles MCP.",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "author": {
     "name": "BuyLifetimeApps"
   },
+  "homepage": "https://conquerstyles.com",
   "keywords": [
     "design",
     "style",
@@ -13,6 +14,11 @@
     "web",
     "mcp"
   ],
+  "privacyPolicyUrl": "https://conquerstyles.com/legal/privacy/",
   "displayName": "ConquerStyles",
+  "supportUrl": "https://conquerstyles.com/support/",
+  "repository": "https://github.com/ishankakkar/conquerstyles-mcp",
+  "documentationUrl": "https://conquerstyles.com/docs/getting-started/",
+  "termsOfServiceUrl": "https://conquerstyles.com/legal/terms/",
   "license": "MIT"
 }
