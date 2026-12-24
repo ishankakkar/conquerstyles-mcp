@@ -14,8 +14,8 @@ Advice, never a gate: report findings, fix what is fixable, let the user decide 
 ## Steps
 1. Get the live address, or the page's HTML and CSS when nothing is online yet (the tools cannot open a page on the user's own computer). Get the saved style with `list_styles` (or the user's client name), so fixes stay in one consistent style.
 2. Check the pages:
-   - If `launch_check` is in your list and not switched off, run it with `url` (or `html` and `css`). Add `email_provider` if the user sends email from the domain.
-   - If `launch_audit` is in your list and not switched off, run it after that with `url` (or `html`) and `style_id` (or `client`). If it says no browser was available, run the probe it returns in a 390 px window and send the numbers back as `phone_snapshot`.
+   - If `launch_check` is in your list and not switched off, run it with the site's address (or `html` and `css`). Add `email_provider` if the user sends email from the domain.
+   - If `launch_audit` is in your list and not switched off, run it after that with the site's address (or `html`) and `style_id` (or `client`). If it says no browser was available, run the probe it returns in a 390 px window and send the numbers back as `phone_snapshot`.
    - Other way: do the check yourself with the list below.
 3. Domain: `domain_doctor` with `domain` (the live domain) and `email_provider` if known. Give the user the exact DNS records it names; do not edit DNS yourself. Other way: open the site's unencrypted address, and its address with www in front, and see that both end at the one encrypted address, and look up the domain's MX, SPF, DKIM and DMARC records with any DNS lookup page.
 4. Missing share images, icons or manifest: follow the share-images-and-icons skill.
@@ -26,7 +26,7 @@ Advice, never a gate: report findings, fix what is fixable, let the user decide 
 2. Every page has its own title (about 60 characters) and description (about 155), one main heading, and a language set.
 3. `og:image` is a full address, encrypted and with the domain in it, and it opens. The tab icon and the phone's home screen icon open too.
 4. `robots.txt` lets search engines in, and the sitemap it names opens and lists the real pages.
-5. A made-up address gives a real 404 page with a way back, not a blank page and not the home page.
+5. A made-up address gives a real 404 page with a way back, not a blank page and not the front page.
 6. At 390 px wide: no sideways scroll, text at least 16 px, buttons at least 44 px tall.
 7. Every link on the main pages opens. Forms send, and say so.
 8. Pictures have alt text, a size, and are not many times larger than they are shown.

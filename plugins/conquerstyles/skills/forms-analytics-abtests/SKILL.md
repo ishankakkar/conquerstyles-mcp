@@ -1,6 +1,6 @@
 ---
 name: forms-analytics-abtests
-description: Use when a static or hosted site needs a working contact, newsletter or waitlist form without a backend, privacy-first analytics, a report on what visitors do, what to fix on a page, or an A/B test of a section or headline. Uses the ConquerStyles forms, analytics and A/B tools.
+description: Use when a static or hosted site needs a working contact, newsletter or waitlist form without a backend, analytics without cookies, a report on what visitors do, what to fix on a page, or an A/B test of a section or headline. Uses the ConquerStyles forms, analytics and A/B tools.
 ---
 
 # Forms, analytics and A/B tests

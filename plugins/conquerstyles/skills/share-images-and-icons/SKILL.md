@@ -38,7 +38,7 @@ You draw these yourself, as small HTML pages at the exact size, then save them a
 1. Look at every share image at full size and at 300 px wide. The title is still readable, nothing is cut off, no fallback font is showing.
 2. Look at the icon at 16 px and 32 px, on a light and a dark tab.
 3. Text on the ground reads clearly (contrast of 4.5 to 1 or more).
-4. After the site is deployed, open the page's source, and open the full address of each picture and icon it names. Every one opens, and `og:image` is a full, encrypted address. If `launch_check` is in your list and not switched off, run it with `url` as well, and fix what it lists under Search and sharing and under Icons. Other way: the two checks by hand are enough.
+4. After the site is deployed, open the page's source, and open the full address of each picture and icon it names. Every one opens, and `og:image` is a full, encrypted address. If `launch_check` is in your list and not switched off, run it with the site's address as well, and fix what it lists under Search and sharing and under Icons. Other way: the two checks by hand are enough.
 
 ## Tell the user
 - Which files were made, where they sit, and which pages have their own picture.

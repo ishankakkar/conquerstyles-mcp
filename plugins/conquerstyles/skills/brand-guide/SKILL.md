@@ -17,7 +17,7 @@ For rules that AI tools read in a project, use `style-in-project-rules`.
 1. Pick the style: `list_styles` (or `client`), then `get_style`. No style yet: `style-from-site-or-file` or `brand-kit` first.
 2. Look at it as the reader will: a clear name (`rename_style` if it still has a working title), readable text on every ground, both faces named. Fix values with `new_version` first; the guide shows what is saved.
 3. Ask who it is for, and whether it may have a link that anyone can open.
-4. `export_style` with `id`, `kind` guide and `share` false. No public link is made; the user opens `owner_guide` while signed in, or passes on the file behind `guide_zip`. Only after they agree to a link that anyone can open, call it again with `share` true: `guide_url` then shows the style with previews only, no code and no files.
+4. `export_style` with `id`, `kind` guide and `share` false. No public link is made; the user opens `owner_guide` while signed in, or passes on the file behind `guide_zip`. Only after they agree to a link that anyone can open, call it again with `share` true: the link in the reply then shows the style with previews only, no code and no files.
 5. Tell the user they can switch the link off or give it an end date on the style's page in the ConquerStyles app.
 6. What the guide does not have, write as a short page of its own if the reader needs it: how the logo is used, the tone of the words, two or three real examples. Use only what the user told you.
 

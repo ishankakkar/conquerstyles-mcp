@@ -5,7 +5,7 @@ Colours and faces come from `get_style`; the words come from the page.
 ## Three layouts
 All are 1200 x 630 with 72 px clear on every side. Use the same layout for pages of the same kind.
 
-1. **Large headline.** For a home page or an article. The title fills the upper two thirds, 84 to 120 px, set tight, flush left. Under it one short line in the softer ink. The logo sits bottom left, the domain bottom right. A band of the accent, 16 px high, runs along the bottom edge. This is the card described below.
+1. **Large headline.** For a front page or an article. The title fills the upper two thirds, 84 to 120 px, set tight, flush left. Under it one short line in the softer ink. The logo sits bottom left, the domain bottom right. A band of the accent, 16 px high, runs along the bottom edge. This is the card described below.
 2. **Words left, product right.** For a product or feature page. The left 520 px hold the logo at the top, the title at 64 to 72 px in the middle, and the domain at the bottom. The right side is a field of the accent from top to bottom, 536 px wide. On it lies a real screen of the product, cropped from its top left corner, with the style's corner radius; it runs off the right and the bottom edge. No device drawing, no tilt.
 3. **One large number.** For a page whose point is a figure: a price, a year, a result. The number stands alone at 280 to 360 px in the accent, flush left. Ask for lining figures (the CSS value `lining-nums`), because some faces hang digits below the line. Under it, at least 32 px lower than the lowest digit, one line of at most eight words at 40 px says what it counts. The logo is at the top left, the domain at the bottom right. Use only a number that is on the page.
 
@@ -48,8 +48,8 @@ A file named `opengraph-image.tsx` in the `app` folder is the site's default; th
 
 What this renderer needs:
 - Every element with more than one child has `display` set to flex. No grid, and no CSS variables, so write the colours out.
-- The font file is `.ttf`, `.otf` or `.woff`. ConquerStyles pieces bring `.woff2`, which it cannot read. Take the same family's `.ttf` from where the family is published (for an open-licence family, its page on Google Fonts or its own project), and keep its licence beside it. If the family is the user's own, ask them for the file. With no file at hand, leave `fonts` out and say the picture uses a stand-in face.
-- The path is read from the project's root while the site is built. For a picture drawn at each request, build the full path the way the Next.js documentation on this file shows.
+- The font file is `.ttf`, `.otf` or `.woff`. ConquerStyles pieces bring `.woff2`, which it cannot read. Take the same family's `.ttf` from where the family is published (for a free family, its page on Google Fonts or its own project), and keep beside it the text that says how it may be used. If the family is the user's own, ask them for the file. With no file at hand, leave `fonts` out and say the picture uses a stand-in face.
+- The path is read from the project's root while the site is built. For a picture drawn at each request, build the full path the way Next.js's own page on this file shows.
 
 ## Head tags
 Every page's head holds these, each as a `meta` element with `property` (or `name` for the last two) and `content`:
@@ -58,13 +58,14 @@ Every page's head holds these, each as a `meta` element with `property` (or `nam
 |---|---|
 | `og:title` | the page's title |
 | `og:description` | one short line |
-| `og:url` | the page's own full address, encrypted and with the domain in it |
-| `og:image` | the picture's full address, the same way |
+| `og:image` | the picture's full address, encrypted and with the domain in it |
 | `og:image:width` | 1200 |
 | `og:image:height` | 630 |
 | `og:image:alt` | what the picture says |
 | `twitter:card` | summary_large_image |
 | `theme-color` | the ground |
+
+One more of the same family holds the page's own full address.
 
 And four `link` elements, each with `rel` and `href`:
 
@@ -84,7 +85,7 @@ A JSON object with these fields:
 |---|---|
 | `name` | the site's name |
 | `short_name` | a short form, at most 12 letters |
-| `start_url` | a single slash |
+| the field for the address the app starts at | a single slash |
 | `display` | standalone |
 | `background_color` | the ground |
 | `theme_color` | the ground |

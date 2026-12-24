@@ -27,7 +27,7 @@ For one section, or when there is no collection, use `build-in-my-style`.
 5. An undecided slot: show the user the recommendation and one or two others, and let them choose. If nobody answers, take the recommendation and say why.
 6. A gap: use the base kit's own section when the plan says so. Otherwise look with `find` and offer two or three, or make a quiet section from the style's values.
 7. Assemble the pages. Keep every piece as it is; replace only the sample words and pictures with the user's own. Do not invent facts, prices or testimonials. One or two big moments a page.
-8. When the site is online and the user agrees, `post_collection_results` with `id` and `url` records the address on the collection.
+8. When the site is online and the user agrees, `post_collection_results` with `id` and the site's address records it on the collection.
 
 Other way, when `build_from_collection` is missing or a pick cannot be taken: read the collection with `get_collection`, take the picks one by one with `get`, set the variables in each `token_map` to the values from `get_style`, and put them together in the same order. Fill the rest from the free set (`find` with `free_only` true).
 

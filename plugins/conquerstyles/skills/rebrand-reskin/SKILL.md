@@ -29,7 +29,7 @@ Keep the structure and the motion. Change colours, fonts, logo and copy. Strip o
 ## Tell the user
 - What changed (colours, faces, logo, copy) and what stayed (layout, motion).
 - Anything removed because they named it.
-- What still needs them: a logo file, final copy, a font licence.
+- What still needs them: a logo file, final copy, the right to use a font.
 
 ## Long replies
 `get` and `restyle` send the files in one reply when they fit (`complete: true`). When `complete` is false no file has come yet: call the same tool again the same way, once for each line of `fetch_plan`, with `file` set to that line, and write each file at its path. A name ending `#2/3` is part 2 of 3 of one file: join the parts in order with nothing between them (decode base64 parts first). If a reply carries `next` with more files, fetch those too. This costs nothing more. `restyle` sends only the files the style changed: call `get` for the item first, then write the `restyle` files over them.

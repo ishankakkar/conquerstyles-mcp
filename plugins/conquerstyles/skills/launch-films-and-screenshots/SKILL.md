@@ -29,7 +29,7 @@ A number is the most letters a slot takes. A star marks what must be filled.
 | Film caption | caption-lit, caption-block, caption-type | film size, as long as you set | caption* 80, 60, 64; screenshot |
 | Film end | end-cta | film size, 4 s | title* 36, cta 24, site 32, logo, screenshot |
 | Film end | end-shrink | film size, 4 s | screenshot*, title* 36, cta 24, site 32, logo |
-| Film end | end-url | film size, 4 s | site* 28, title 30, cta 44, logo, screenshot |
+| Film end | the end card that shows the address large (the third of the end screens) | film size, 4 s | site* 28, title 30, cta 44, logo, screenshot |
 | Square clip | social-launch | 1080 x 1080, 6 s | screenshot*, title* 40, caption 22, site 32, logo |
 | Square clip | social-zoom | 1080 x 1080, 6 s | screenshot*, title* 36, cta 22, site 32, logo |
 

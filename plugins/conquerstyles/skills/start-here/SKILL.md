@@ -45,7 +45,7 @@ Find out what this user has, say it in plain words, and begin with the one step 
 | Words, prices and posts changed | `content-cms` |
 | Forms, visitor numbers, A/B tests | `forms-analytics-abtests` |
 | A warning when the site is down, a status page | `uptime-and-status-page` |
-| A desktop or phone app delivered: updates, licences, testers | `ship-an-app` |
+| A desktop or phone app delivered: updates, paid keys, testers | `ship-an-app` |
 | A database behind sign-in, a waitlist or billing | `database-recipes` |
 
 Do not read the table out. Name the two or three that fit what the user does.

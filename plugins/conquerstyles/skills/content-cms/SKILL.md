@@ -1,14 +1,14 @@
 ---
 name: content-cms
-description: Edit the words, prices, lists, pictures, blog posts and changelog entries of a site without touching its design. Use when the user asks to change copy, update a price or contact email, add a blog post or changelog entry, or check a site's content file.
+description: Edit the words, prices, lists, pictures, blog posts and what's-new entries of a site without touching its design. Use when the user asks to change copy, update a price or contact email, add a blog post or a note on what changed, or check a site's content file.
 ---
 
 # Content edits
 
-Change a site's words, never its design. The server never writes to the repository: you save the result yourself.
+Change a site's words, never its design. The server never writes to the project: you save the result yourself.
 
 ## When to use
-- "Change the price to 260", "set the contact email", "add a blog post about glazing", "add a changelog entry".
+- "Change the price to 260", "set the contact email", "add a blog post about glazing", "add an entry on what's new".
 - A site with its content in files, or a site whose words sit in its pages.
 
 ## Which way

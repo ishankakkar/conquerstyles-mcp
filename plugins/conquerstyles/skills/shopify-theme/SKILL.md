@@ -19,7 +19,7 @@ State the limit first: the ConquerStyles MCP does not return a ready Shopify the
 1. Ask the user for a preview link of the theme; open home, collection, product and cart at phone and desktop width.
 2. Run `check_page` with each page's HTML and CSS.
 3. Fix every failure, reload, run it again until clean.
-4. Then run the launch-check skill on the live URL.
+4. Then run the launch-check skill on the live store.
 
 ## Tell the user
 - What was set (colours, fonts, shape) and in which files.

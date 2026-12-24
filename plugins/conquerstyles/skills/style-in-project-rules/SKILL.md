@@ -1,6 +1,6 @@
 ---
 name: style-in-project-rules
-description: Write the user's saved style into a project as rules, so every AI coding tool that works there keeps to it. Use when asked to "make my AI always use my style", add design rules to a repository, or give the style to another AI coding tool or an AI page builder.
+description: Write the user's saved style into a project as rules, so every AI coding tool that works there keeps to it. Use when asked to "make my AI always use my style", add design rules to a project, or give the style to another AI coding tool or an AI page builder.
 ---
 
 # My style in my project's rules
@@ -8,13 +8,13 @@ description: Write the user's saved style into a project as rules, so every AI c
 After this, any AI that opens the project reads the style first, without being told.
 
 ## When to use
-- A repository where AI tools write the interface.
+- A project where AI tools write the interface.
 - An AI builder with a box for project instructions.
 
 ## Steps
 1. Pick the style: `list_styles` (or `client`), then `get_style`. No style yet: `style-from-site-or-file` or `brand-kit` first.
 2. Choose the form with the user:
-   - A repository: `export_style` with `id` and without `kind`. What comes by default is the pack for AI coding tools. When they use one tool only, send its name as `target`; the tool's own description lists the names it takes. It holds the rules in the form each tool reads, the style with its tokens, and a checklist.
+   - A project with code: `export_style` with `id` and without `kind`. What comes by default is the pack for AI coding tools. When they use one tool only, send its name as `target`; the tool's own description lists the names it takes. It holds the rules in the form each tool reads, the style with its tokens, and a checklist.
    - One file only: `kind` design-md. It is a single file of design rules that any tool can be pointed to.
    - An AI builder: `kind` paste-in with the builder's name as `target`, again from the list in the tool's description, or chat for any other. It is a text cut to the size of that tool's instruction box.
 3. A long reply comes as a list of files (`complete` false): call again the same way with `file` set to each line of `fetch_plan`, and join a file that comes in parts in order, with nothing between them.

@@ -16,9 +16,9 @@ One theme file that every screen reads, so the app looks like the site.
 2. Find out how the app is styled: look at its dependency file and at one screen. That gives the `target`: expo, nativewind, uniwind, unistyles, tamagui or flutter. If the app has no styling library, use expo or flutter; do not add a library the user did not ask for.
 3. `export_style` with `id`, `kind` mobile and `target`. To take a kit's own look instead of a saved style, send `kit` (a kit id from `find`) in place of `id`. If the reply is a list of files, call again the same way with `file` set to each line of `fetch_plan`.
 4. Read `notes` and `derived_mode` in the reply: they say whether the dark or the light colours were worked out from the other. Tell the user, and change them if the brand has its own.
-5. Write each file under its path and follow `mobile/README.md` from the reply: where each file goes, how to bundle the faces, and the rules for the screens. If the app already has a theme file, bring the values into it; never overwrite it without showing what goes.
+5. Write each file under its path and follow the guide in the reply's `mobile` folder: where each file goes, how to bundle the faces, and the rules for the screens. If the app already has a theme file, bring the values into it; never overwrite it without showing what goes.
 6. Replace the values in the screens with the theme's names, one screen at a time: colours, faces, radius, spacing. No screen keeps a colour or a size typed in.
-7. Fonts: use the family names in `faces`. Add the font files the way the app already loads fonts, with their licence.
+7. Fonts: use the family names in `faces`. Add the font files the way the app already loads fonts, and keep beside them the text that says how they may be used.
 
 Other way, without `export_style`: write the theme file yourself from `get_style`. One name per role (ground, surface, ink, soft ink, line, accent, text on the accent), light and dark, the two faces, the corner radius, and a spacing scale. Then go on with step 6.
 
@@ -31,7 +31,7 @@ Other way, without `export_style`: write the theme file yourself from `get_style
 ## Tell the user
 - Which files hold the theme and which screens use it now.
 - Which colours were worked out rather than given.
-- Which fonts they must add or license.
+- Which fonts they must add, or pay for.
 
 ## Credits, missing tools and refusals
 - Before a job that takes credits, call `account_status` (it costs nothing) and tell the user what the job will take and how many credits are left. Never guess a price, a limit or what a plan has.
