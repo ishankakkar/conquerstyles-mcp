@@ -6,11 +6,11 @@ Everything here happens on the user's side. You need a browser that you can stee
 The kit's preview shows all its screens together. To render one, save the package's files at their own paths and write a small page beside its `index.html`:
 
 1. The page's root element (`html`) carries the attribute `data-lm-standalone`, without a value, and the attribute `data-cs-kit` with the value launch-media.
-2. Its head loads four stylesheets in this order: `fonts.css`, `shared/kit-launch-media._core.css`, the frame's own, for example `pieces/screen/kit-launch-media.store-phone.css`, and `tokens.css`. That one comes last, because it holds the user's colours and faces.
+2. Its head loads four stylesheets in this order: `fonts.css`, `shared/kit-launch-media._core.css`, the frame's own, in the `screen` folder inside `pieces`, whose name ends with the frame's name, such as store-phone, and `tokens.css`. That one comes last, because it holds the user's colours and faces.
 3. After them come two style rules of the page's own:
    - `html` and `body`: no margin, 100% wide and high, overflow hidden, and a transparent background marked important. Without that mark the kit's own ground wins, and a caption would cover the film.
    - the class `lm`: 100vw wide, 100vh high and an automatic aspect ratio, all three marked important.
-4. Its body holds the frame: the `div` with the class `lm` from the frame's own HTML file, for example `pieces/screen/kit-launch-media.store-phone.html`. Leave out the `figure` around it and its `figcaption`.
+4. Its body holds the frame: the `div` with the class `lm` from the frame's own HTML file, which sits beside the frame's stylesheet under the same name. Leave out the `figure` around it and its `figcaption`.
 5. At the end of the body it loads the script `shared/kit-launch-media._core.js`.
 
 These paths are the kit's. A single screen fetched as a piece has its own two files at the top, without `pieces/screen/`.

@@ -43,7 +43,7 @@ Film size is 1920 x 1080 or 1080 x 1920; the frame takes the shape of the window
 5. Other way, when the kit cannot be taken: draw the frames yourself as HTML pages at the sizes in the table, from the values in `get_style`: one ground, one accent, the display face large, the product picture as the main thing. Steps 6 to 10 stay the same.
 6. Product pictures: real screens of the user's site or app, with sample data and no personal details. Take them at the size of the frame's screen or larger.
 7. Words: from the user or their site only. One benefit per picture, in the order a new customer needs them. No invented numbers, ratings or awards.
-8. Render each frame at its exact size, following `references/render.md`.
+8. Render each frame at its exact size, following the reference file in this skill's `references` folder.
 9. Film order: title card, the product doing its one main job, two to four captions over it, end card with the address. Record the product at the film's size. Motion comes from the product and the kit's frames; add no other effects.
 10. Music only if the user supplies it. The film must make sense with the sound off.
 

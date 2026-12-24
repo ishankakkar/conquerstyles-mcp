@@ -9,7 +9,7 @@ ConquerStyles is a hosted remote MCP server. Connect it to Claude, ChatGPT, Curs
 - **restyle** any of them to one saved style, so every page, app screen, share image and export looks like one product;
 - check its own work against a rules checklist, measure the site and keep improving it.
 
-You reach ConquerStyles only through the hosted server. Nothing is installed and no code or data ships to you beyond what your AI asks for. **You need a ConquerStyles account; a free one is enough to start.** What each plan holds and costs: https://conquerstyles.com/pricing/.
+You reach ConquerStyles only through the hosted server. Nothing is installed and no code or data ships to you beyond what your AI asks for. **You need a ConquerStyles account; a free one is enough to start.** What each plan holds and costs is on the pricing page of the ConquerStyles website.
 
 ```
 https://mcp.conquerstyles.com/mcp
@@ -443,7 +443,7 @@ For Electron, Tauri, Expo and React Native, Capacitor, Flutter desktop and nativ
 - No credentials held for your services: database recipes and billing handlers are returned for you to apply. A key another service needs is entered by you in the ConquerStyles app, never given to your AI.
 - Analytics is cookie-free; crash reports and launch counts are opt-in, with random install ids kept only as a daily hash.
 - `connections_list` shows your keys and connected apps but never a secret. Revoke a key or connected app at any time from your workspace.
-- What is sent and kept, in full: [the plugin's README](plugins/conquerstyles/README.md#where-data-goes) and the [privacy policy](https://conquerstyles.com/legal/privacy/).
+- What is sent and kept, in full: the plugin's README, under "Where data goes", and the [privacy policy](https://conquerstyles.com/legal/privacy/).
 
 ---
 
@@ -477,7 +477,7 @@ Yes: export it to tokens, Tailwind, DESIGN.md, Figma, Framer, Webflow, mobile ap
 Ask your AI to run `account_status`. It may be in a group you have not turned on, not part of your account, or switched off for a time.
 
 **What does it cost?**
-There is a free plan, and paid plans for more: https://conquerstyles.com/pricing/.
+There is a free plan, and paid plans for more: see the pricing page of the ConquerStyles website.
 
 **What's new?**
 New pieces and kits arrive in weekly drops. Ask your AI to run `whats_new`, or see https://conquerstyles.com/drops/.

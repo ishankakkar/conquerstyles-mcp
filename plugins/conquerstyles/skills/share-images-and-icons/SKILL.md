@@ -26,7 +26,7 @@ You draw these yourself, as small HTML pages at the exact size, then save them a
 ## Steps
 1. Style: `list_styles` (or `client`), then `get_style`. Take ground, ink, accent, the text colour on the accent, and the display and body faces. No style yet: `style-from-site-or-file` or `brand-kit`.
 2. Mark: use the user's logo file. With no logo, `make_brand` with `save` false returns wordmarks and a square icon as SVG without adding a style, or use one to three letters of the name in the display face. Never redraw or guess a real logo.
-3. Share image: read `references/share-image.md`. Pick the one of its three layouts that suits the page: a large headline, words beside a product picture, or one large number. One idea per card: the page's title large (at least 64 px, three lines at most), one short line, the logo and the domain. Keep 72 px clear on every side. The ground, ink, accent and faces come from the style; the words come from the page itself.
+3. Share image: read the reference file in this skill's `references` folder. Pick the one of its three layouts that suits the page: a large headline, words beside a product picture, or one large number. One idea per card: the page's title large (at least 64 px, three lines at most), one short line, the logo and the domain. Keep 72 px clear on every side. The ground, ink, accent and faces come from the style; the words come from the page itself.
 4. Turn it into a picture in the way your setup allows:
    - A Next.js app: write the `opengraph-image` file as the reference describes. Next.js draws the picture, so there is nothing to save.
    - A browser you control: open the HTML at 1200 x 630 with a scale of 1, wait until the fonts have loaded, take the screenshot.
