@@ -18,7 +18,7 @@ Two real paths exist. Choose by what the user has.
 5. Give the user the zip. Adding it to their site is their step, in their WordPress dashboard; switching the site to it is their decision.
 6. Contact form: create the endpoint with `forms` and paste it into the form's data-endpoint (see the forms-analytics-abtests skill). Other way, without `forms`: use the form block or form plugin the site already has, in the theme's colours.
 
-Other way, when the zip cannot be made or you cannot write files: the user can take the WordPress download of the same item in the ConquerStyles app. When the item cannot be taken at all, bring the style into the theme the site already has: put the colours, faces and radius from `get_style` into its `theme.json` (palette, font families, corner radius), and build the pages from the site's own blocks.
+Other way, when the zip cannot be made or you cannot write files: the user can get the WordPress file of the same item in the ConquerStyles app. When the item cannot be taken at all, bring the style into the theme the site already has: put the colours, faces and radius from `get_style` into its `theme.json` (palette, font families, corner radius), and build the pages from the site's own blocks.
 
 ## Self-check loop
 1. Open the site at phone and desktop width.
@@ -40,5 +40,5 @@ Other way, when the zip cannot be made or you cannot write files: the user can t
 - A tool you need is not in your list: call `account_status` and tell the user what it says about it. If the tool belongs to a group that is off, the user turns the group on in the ConquerStyles app under Connect your AI, "Tools your AI has", and a new chat then has it; they do not have to change the connector's address. Meanwhile take the "Other way".
 - A reply says `needs_confirm`: nothing was taken. Tell the user its `cost` and `balance`, and send `confirm` true, in the call its `next` names, only after they say yes. If nobody is there to say yes, do not confirm for them.
 - Any other refusal: give the user its `message` as written and do what its `next` says, but never spend credits they have not agreed to.
-- Something is not part of the user's plan: say only that, and give https://conquerstyles.com/pricing/ if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
+- Something is not part of the user's plan: say only that, and name the pricing page of the ConquerStyles website if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
 - Never stop and wait for an answer that may not come. Finish with what is free or already theirs, and list in your summary what you left out and what it would take.

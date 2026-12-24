@@ -33,14 +33,14 @@ Launch and after
 - **ship-an-app**: updates, licences, flags and beta testers for desktop and phone apps
 
 ## Plans
-You need a ConquerStyles account. What each plan holds and costs is on https://conquerstyles.com/pricing/. Ask your AI what your account has: the server answers that, never the plugin.
+You need a ConquerStyles account. What each plan holds and costs is on the pricing page of the ConquerStyles website. Ask your AI what your account has: the server answers that, never the plugin.
 
 ## Keys and sign-in
 - You sign in to ConquerStyles in your browser (OAuth) when your AI first connects. Your AI never sees your password, and the plugin stores no keys.
-- The plugin never asks for, reads or passes a key or secret for any other service. Settings that need another service's key (such as Cloudflare Turnstile for forms, a payment service or a signing key) are entered by you in the ConquerStyles app, not through your AI.
+- The plugin never asks for, reads or passes a key for any other service. Settings that need another service's key (such as Cloudflare Turnstile for forms, a payment service or signed app updates) are entered by you in the ConquerStyles app, not through your AI.
 
 ## Where data goes
-- **ConquerStyles** (mcp.conquerstyles.com and api.conquerstyles.com) receives:
+- **ConquerStyles** (its hosted server, the only address this plugin connects to) receives:
   - your requests, and usage records for your account;
   - the styles, brands, items and collections you save;
   - what your AI sends to be read or checked: the text of a stylesheet or theme file, a page, a picture, a document, or your site's content file;
@@ -55,7 +55,7 @@ You need a ConquerStyles account. What each plan holds and costs is on https://c
   - to your buyers: once you have connected a payment service to an app, each buyer is emailed a licence key by itself.
 - **Your own accounts on other services**, only when you ask for that skill's output there, and only by your own hand and sign-in: your Shopify store, WordPress site, Figma, Framer or Webflow project, Supabase project, payment service, or Google Slides and Google Docs.
 
-The skills send your data nowhere else. See the [privacy policy](https://conquerstyles.com/legal/privacy/).
+The skills send your data nowhere else. See the privacy policy on the ConquerStyles website.
 
 ## Help
-[Getting started](https://conquerstyles.com/docs/getting-started/) and [support](https://conquerstyles.com/support/).
+A guide to getting started and the support page are on the ConquerStyles website.

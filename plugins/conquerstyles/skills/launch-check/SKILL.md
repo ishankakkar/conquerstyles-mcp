@@ -17,14 +17,14 @@ Advice, never a gate: report findings, fix what is fixable, let the user decide 
    - If `launch_check` is in your list and not switched off, run it with `url` (or `html` and `css`). Add `email_provider` if the user sends email from the domain.
    - If `launch_audit` is in your list and not switched off, run it after that with `url` (or `html`) and `style_id` (or `client`). If it says no browser was available, run the probe it returns in a 390 px window and send the numbers back as `phone_snapshot`.
    - Other way: do the check yourself with the list below.
-3. Domain: `domain_doctor` with `domain` (the live domain) and `email_provider` if known. Give the user the exact DNS records it names; do not edit DNS yourself. Other way: open the plain http address and the www address and see that both end at the one https address, and look up the domain's MX, SPF, DKIM and DMARC records with any DNS lookup page.
+3. Domain: `domain_doctor` with `domain` (the live domain) and `email_provider` if known. Give the user the exact DNS records it names; do not edit DNS yourself. Other way: open the site's unencrypted address, and its address with www in front, and see that both end at the one encrypted address, and look up the domain's MX, SPF, DKIM and DMARC records with any DNS lookup page.
 4. Missing share images, icons or manifest: follow the share-images-and-icons skill.
 5. A launch film or store screenshots, only if asked: follow the launch-films-and-screenshots skill.
 
 ## The check by hand
 1. `check_page` with each main page's `html` and `css`, and `facts` (the copy the user gave you).
 2. Every page has its own title (about 60 characters) and description (about 155), one main heading, and a language set.
-3. `og:image` is a full https address and it opens. The tab icon and the phone's home screen icon open too.
+3. `og:image` is a full address, encrypted and with the domain in it, and it opens. The tab icon and the phone's home screen icon open too.
 4. `robots.txt` lets search engines in, and the sitemap it names opens and lists the real pages.
 5. A made-up address gives a real 404 page with a way back, not a blank page and not the home page.
 6. At 390 px wide: no sideways scroll, text at least 16 px, buttons at least 44 px tall.
@@ -49,5 +49,5 @@ Advice, never a gate: report findings, fix what is fixable, let the user decide 
 - A tool you need is not in your list: call `account_status` and tell the user what it says about it. If the tool belongs to a group that is off, the user turns the group on in the ConquerStyles app under Connect your AI, "Tools your AI has", and a new chat then has it; they do not have to change the connector's address. Meanwhile take the "Other way".
 - A reply says `needs_confirm`: nothing was taken. Tell the user its `cost` and `balance`, and send `confirm` true, in the call its `next` names, only after they say yes. If nobody is there to say yes, do not confirm for them.
 - Any other refusal: give the user its `message` as written and do what its `next` says, but never spend credits they have not agreed to.
-- Something is not part of the user's plan: say only that, and give https://conquerstyles.com/pricing/ if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
+- Something is not part of the user's plan: say only that, and name the pricing page of the ConquerStyles website if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
 - Never stop and wait for an answer that may not come. Finish with what is free or already theirs, and list in your summary what you left out and what it would take.

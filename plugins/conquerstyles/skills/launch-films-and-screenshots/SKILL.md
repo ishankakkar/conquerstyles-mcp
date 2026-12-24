@@ -5,7 +5,7 @@ description: Make a launch film, demo clip, square social clip, App Store or Goo
 
 # Launch films and store screenshots
 
-ConquerStyles supplies the designed frames (the Launch media kit) in the user's style. You fill them with the real product and turn them into pictures and clips with your own browser and video tool. No ConquerStyles tool makes the film. The kit takes credits, and so does a single frame: ask `account_status` what each takes.
+ConquerStyles supplies the designed frames (the Launch media kit) in the user's style. You fill them with the real product and turn them into pictures and clips on the user's side, with a browser and a video tool. No ConquerStyles tool makes the film. The kit takes credits, and so does a single frame: ask `account_status` what each takes.
 
 ## When to use
 - A film or clip of a site or app for launch day.
@@ -70,5 +70,5 @@ If you cannot run a browser, give the user the filled frame pages and say which 
 - A tool you need is not in your list: call `account_status` and tell the user what it says about it. If the tool belongs to a group that is off, the user turns the group on in the ConquerStyles app under Connect your AI, "Tools your AI has", and a new chat then has it; they do not have to change the connector's address. Meanwhile take the "Other way".
 - A reply says `needs_confirm`: nothing was taken. Tell the user its `cost` and `balance`, and send `confirm` true, in the call its `next` names, only after they say yes. If nobody is there to say yes, do not confirm for them.
 - Any other refusal: give the user its `message` as written and do what its `next` says, but never spend credits they have not agreed to.
-- Something is not part of the user's plan: say only that, and give https://conquerstyles.com/pricing/ if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
+- Something is not part of the user's plan: say only that, and name the pricing page of the ConquerStyles website if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
 - Never stop and wait for an answer that may not come. Finish with what is free or already theirs, and list in your summary what you left out and what it would take.

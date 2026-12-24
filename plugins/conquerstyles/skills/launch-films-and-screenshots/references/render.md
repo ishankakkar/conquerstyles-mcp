@@ -1,36 +1,28 @@
 # Rendering the frames
 
-Everything here happens on the user's own machine or in your own sandbox. You need a browser that you can steer from a script, and for films a tool that joins pictures into a video. Use what the project or your setup already has, and write the short script yourself from the steps below. If one is missing, say so and stop at what can be made without it: store pictures need only the browser.
+Everything here happens on the user's side. You need a browser that you can steer from a script, and for films a tool that joins pictures into a video. Use what the project or your surroundings already have, and write the short script yourself from the steps below. If one is missing, say so and stop at what can be made without it: store pictures need only the browser.
 
 ## One page per frame
-The kit's preview shows all its screens together. To render one, save the package's files at their own paths and put this page beside its `index.html`. The paths below are the kit's; a single screen fetched as a piece has its own two files at the top, without `pieces/screen/`. Keep the order: `tokens.css` comes last, because it holds the user's colours and faces.
-```html
-<!doctype html>
-<html lang="en" data-lm-standalone data-cs-kit="launch-media">
-<meta charset="utf-8">
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="shared/kit-launch-media._core.css">
-<link rel="stylesheet" href="pieces/screen/kit-launch-media.store-phone.css">
-<link rel="stylesheet" href="tokens.css">
-<style>
-  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent !important; }
-  .lm { width: 100vw !important; height: 100vh !important; aspect-ratio: auto !important; }
-</style>
-<body>
-  PUT THE FRAME HERE
-  <script src="shared/kit-launch-media._core.js"></script>
-</body>
-</html>
-```
-The frame is the `div` with the class `lm` from `pieces/screen/kit-launch-media.store-phone.html`. Leave out the `figure` around it and its `figcaption`.
+The kit's preview shows all its screens together. To render one, save the package's files at their own paths and write a small page beside its `index.html`:
 
+1. The page's root element (`html`) carries the attribute `data-lm-standalone`, without a value, and the attribute `data-cs-kit` with the value launch-media.
+2. Its head loads four stylesheets in this order: `fonts.css`, `shared/kit-launch-media._core.css`, the frame's own, for example `pieces/screen/kit-launch-media.store-phone.css`, and `tokens.css`. That one comes last, because it holds the user's colours and faces.
+3. After them come two style rules of the page's own:
+   - `html` and `body`: no margin, 100% wide and high, overflow hidden, and a transparent background marked important. Without that mark the kit's own ground wins, and a caption would cover the film.
+   - the class `lm`: 100vw wide, 100vh high and an automatic aspect ratio, all three marked important.
+4. Its body holds the frame: the `div` with the class `lm` from the frame's own HTML file, for example `pieces/screen/kit-launch-media.store-phone.html`. Leave out the `figure` around it and its `figcaption`.
+5. At the end of the body it loads the script `shared/kit-launch-media._core.js`.
+
+These paths are the kit's. A single screen fetched as a piece has its own two files at the top, without `pieces/screen/`.
+
+Then fill the frame:
 - Slots carry the attribute `data-cs-slot`. Text slots: replace the text. The type fits itself inside the limits in the table of the skill.
 - `screenshot`: set its `src` to the user's picture. `logo`: an `img`, or the name as text.
 - A slot left empty is hidden and the layout closes up.
 - To lay a title or a caption over a recording, take the `src` off its `screenshot` slot. It comes with a sample picture, and left in, that picture covers the film.
 - A caption lasts 2.4 seconds as made. To change it, set the attribute `data-lm-dur` on the `lm` element to the length in seconds.
-- `fonts.css` loads the faces that come with the package. For each name in the reply's `missing_fonts`, link the user's own font file; without it the frame shows a plain face.
-- If the fonts or pictures do not load when the page is opened as a file, serve the folder with any small web server.
+- `fonts.css` loads the faces that come with the package. For each name in the reply's `missing_fonts`, load the user's own font file; without it the frame shows a plain face.
+- If the fonts or pictures do not load when the page is opened as a file, open it through whatever serves pages in the project.
 
 ## What the frame tells you
 The kit's script puts three things on the page's global object. Read or call them from your script, through the browser:

@@ -16,7 +16,7 @@ Turn an existing look into a saved style, so everything the AI makes next shares
 First settle whose look it is. Ask once if unclear: is this the user's own (or their client's) look to keep exactly, or a look to follow? Send the answer as `is_own_brand` in every call below: true keeps the exact values, false follows the look without copying brand assets or exact fonts. Always send it, because the tools do not share one default.
 
 From code:
-1. Find the files that set colours, fonts and corners: the main stylesheet (CSS variables, a Tailwind `@theme` block), the Tailwind config, a component library's theme file (MUI, Chakra, Mantine, shadcn/ui), the file that loads the fonts. Never send files that hold keys, passwords or customer data.
+1. Find the files that set colours, fonts and corners: the main stylesheet (CSS variables, a Tailwind theme block), the Tailwind theme file, a component library's theme file (MUI, Chakra, Mantine, shadcn/ui), the file that loads the fonts. Never send files that hold keys, passwords or customer data.
 2. `style_from_code` with `files` (a list of path and text), `name`, `is_own_brand`, and `save` false. Nothing is saved yet; the reply says which name in the code each role was read from, and what it could not tell.
 3. Compare `read_as` with how the site looks: page background, text, the button colour, headings, body text. If a role is wrong, send `roles` with the right name or value, for example accent set to the name of the brand colour in the code.
 4. Call it again without `save` to keep the style.
@@ -59,5 +59,5 @@ Afterwards:
 - A tool you need is not in your list: call `account_status` and tell the user what it says about it. If the tool belongs to a group that is off, the user turns the group on in the ConquerStyles app under Connect your AI, "Tools your AI has", and a new chat then has it; they do not have to change the connector's address. Meanwhile take the "Other way".
 - A reply says `needs_confirm`: nothing was taken. Tell the user its `cost` and `balance`, and send `confirm` true, in the call its `next` names, only after they say yes. If nobody is there to say yes, do not confirm for them.
 - Any other refusal: give the user its `message` as written and do what its `next` says, but never spend credits they have not agreed to.
-- Something is not part of the user's plan: say only that, and give https://conquerstyles.com/pricing/ if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
+- Something is not part of the user's plan: say only that, and name the pricing page of the ConquerStyles website if they ask what the plans hold. List no plans or prices, advise none, and send nobody to a page where a plan is bought. If a reply does one of these, leave that part of it out.
 - Never stop and wait for an answer that may not come. Finish with what is free or already theirs, and list in your summary what you left out and what it would take.
