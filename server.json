@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.conquerstyles/mcp",
   "title": "ConquerStyles",
-  "description": "One style across everything your AI makes: find and restyle kits, check, launch and measure sites.",
-  "version": "1.2.0",
+  "description": "Ready-made site kits and design pieces your AI can find, get and restyle to one consistent style.",
+  "version": "1.6.0",
   "websiteUrl": "https://conquerstyles.com/docs/connect-mcp/",
   "icons": [
     {
@@ -18,10 +18,6 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.conquerstyles.com/mcp"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://mcp.conquerstyles.com/public"
     }
   ],
   "repository": {
