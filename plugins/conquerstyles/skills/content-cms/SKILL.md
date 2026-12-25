@@ -12,16 +12,17 @@ Change a site's words, never its design. The server never writes to the project:
 - A site with its content in files, or a site whose words sit in its pages.
 
 ## Which way
-Look for `content/content.json` and `content/model.json` in the project.
+Look in the project for the two files that a site with a content file has:
+- A site made from a ConquerStyles kit starter (`content/content.json` and `content/model.json`).
 - Both are there (some ConquerStyles templates, such as Proof & Pour, and sites exported earlier): follow "With a content file".
 - They are not there, which is usual for a site made from a kit: say so and follow "In the pages themselves".
 
 ## With a content file
-1. `content_model` with `model` (the site's own `content/model.json`) and `content` (the current `content/content.json`). It lists every field (key, label, type, length limit, current value), the collections, and any problems in the content file. Fix problems first.
+1. `content_model` with `model` (the site's own model file) and `content` (its current content file). It lists every field (key, label, type, length limit, current value), the collections, and any problems in the content file. Fix problems first.
 2. `content_edit` with `content` (the whole current file), `model`, and either `request` in plain words or `edits` as a list of `{field, value}` using keys from `content_model`. Prefer `edits` when the key is known.
 3. New post: `add_post` with `title` (and `summary`, `body` in Markdown, `date`). New entry in another collection: `add_entry` with `collection`, `title`, and `fields`, `body`, `date` if needed.
 4. If the request fits more than one field, the reply gives candidates: take the one the user plainly meant and send `edits` with that key; if it is not plain, ask. Do not guess.
-5. Write `edited_file` over `content/content.json` and each of `new_files` at its path, then commit. The host rebuilds.
+5. Write `edited_file` over the site's content file and each of `new_files` at its path, then commit. The host rebuilds.
 6. If the site has ConquerStyles analytics and `analytics_sites` is in your list, send its `site_id` with `content_edit` so the edit is noted on its timeline. Other way: leave it out.
 
 ## In the pages themselves

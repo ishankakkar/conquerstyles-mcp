@@ -16,7 +16,7 @@ One deck with the same colours, faces and spacing as the user's site and documen
 2. Pick the format with the user:
    - PowerPoint or Google Slides: `export_style` with `id` and `kind` office. Give the user the links to the PowerPoint template (`potx`) and the pitch deck (`pptx-deck`, which also imports into Google Slides): they open them while signed in to ConquerStyles and hand you the file. Without the file, take the tokens route.
    - Keynote: build the PowerPoint file and open it in Keynote (Keynote imports .pptx). There is no direct Keynote export.
-   - HTML slides (reveal.js, Slidev): set the theme's CSS variables from the values in `get_style`, or from `export_style` with `id` and `kind` dtcg for the same values as a file.
+   - HTML slides, whatever tool makes them: set the theme's CSS variables from the values in `get_style`, or from `export_style` with `id` and `kind` dtcg for the same values as a file.
    - Other way, the tokens route, for any tool: `get_style`, then use its colours, faces, sizes and spacing by role (ground, ink, accent, display face, body face). Build the file with whatever your setup has for making slides.
 3. Plan the story first: one message per slide, a title that states it, then the content. Real numbers and copy from the user only; do not invent facts, prices or logos.
 4. Build with the style: one ground colour, one accent, the display face for titles, the body face for text, the style's spacing scale. Large type: titles at least 40 pt, body at least 20 pt. One idea per slide, at most six lines.

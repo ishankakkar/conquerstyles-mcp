@@ -13,9 +13,9 @@ You make the files or the text; the user brings them into the tool. You cannot p
    - Figma: `kind` figma. A Tokens Studio file with the variables and styles, light and dark, and a map of which value fills which role. Read `notes` in the reply and tell the user if the dark colours were worked out.
    - Framer: `kind` paste-in with `target` framer, a text for Framer's AI box. `kind` framer gives the colour and text styles and a small code component, for reference.
    - Webflow: `kind` webflow. The variables and utility classes, for reference.
-3. Write the returned files to disk and tell the user what to do with each, using `references/import.md`.
+3. Write the returned files to disk and tell the user which file goes where, using `references/import.md`.
 
-Other way, without `export_style`: take the values from `get_style` and give the user one table: role, light value, dark value, headings face, body face, radius. They enter it by hand as Figma variables, Framer styles or Webflow Variables, with the steps in `references/import.md`.
+Other way, without `export_style`: take the values from `get_style` and give the user one table: role, light value, dark value, headings face, body face, radius. They enter it by hand as Figma variables, Framer styles or Webflow Variables, with the steps of the same reference file.
 
 ## Self-check loop
 1. Open the returned files and confirm every role has a value, in light and in dark where the style has both.
