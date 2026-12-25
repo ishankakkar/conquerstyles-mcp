@@ -24,7 +24,7 @@ Other way, without `export_style`: write the theme file yourself from `get_style
 
 ## Self-check loop
 1. Search the screens for typed-in colours and font names. Each one left has a reason.
-2. Look at three screens in light and in dark, on a small and a large phone: text is readable on every ground (contrast of 4.5 to 1), nothing is cut off with large system text.
+2. Look at three screens in light and in dark, on a small and a large phone: text is readable on every ground (the contrast the accessibility guidelines ask of body text), nothing is cut off with large system text.
 3. Buttons and list rows are at least 44 points tall.
 4. The app still builds and the screens behave as before; only the look changed.
 

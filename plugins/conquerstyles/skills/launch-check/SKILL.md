@@ -17,7 +17,7 @@ Advice, never a gate: report findings, fix what is fixable, let the user decide 
    - If `launch_check` is in your list and not switched off, run it with the site's address (or `html` and `css`). Add `email_provider` if the user sends email from the domain.
    - If `launch_audit` is in your list and not switched off, run it after that with the site's address (or `html`) and `style_id` (or `client`). If it says no browser was available, run the probe it returns in a 390 px window and send the numbers back as `phone_snapshot`.
    - Other way: do the check yourself with the list below.
-3. Domain: `domain_doctor` with `domain` (the live domain) and `email_provider` if known. Give the user the exact DNS records it names; do not edit DNS yourself. Other way: open the site's unencrypted address, and its address with www in front, and see that both end at the one encrypted address, and look up the domain's MX, SPF, DKIM and DMARC records with any DNS lookup page.
+3. Domain: `domain_doctor` with `domain` (the live domain) and `email_provider` if known. Give the user the exact DNS records it names; do not edit DNS yourself. Other way: see that every form of the site's address ends at the one encrypted address, and look up the domain's MX, SPF, DKIM and DMARC records with any DNS lookup page.
 4. Missing share images, icons or manifest: follow the share-images-and-icons skill.
 5. A launch film or store screenshots, only if asked: follow the launch-films-and-screenshots skill.
 

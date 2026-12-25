@@ -15,12 +15,12 @@ Know before the customers do, and tell them in the same look as the site.
 ## Steps
 The tools are in two groups, "Uptime" and "Analytics and forms", and this skill needs both: the site's id and the history come from the second. If one is missing, name both to the user at once.
 
-1. The site: `analytics_sites` lists the user's sites with their `site_id`. Not there yet: `create` true with `domain` and `framework`, and follow the forms-analytics-abtests skill for the tag.
+1. The site: `analytics_sites` lists the user's sites with their `site_id`. Not there yet: `analytics_add_site` with `domain` and `framework`, and follow the forms-analytics-abtests skill for the tag.
 2. What is watched now: `uptime_checks` with `site_id`.
 3. Add a check: `uptime_add_check` with `site_id`, the address to watch (on the site's own domain), `name` (as it shall read on the status page), and `interval_minutes`. Add `keyword` with a word the page must hold, so that an error page with a normal status is caught. Start with the front page and the one page that earns money. Set `expect_status` only when the page answers something other than a normal success.
 4. Try it: `uptime_run_check` with `site_id` and `check_id`. If it fails while the site is fine, correct the address or the word with `uptime_update_check`.
 5. Alerts: `uptime_settings` shows where they go. Emails to the owner are on from the start; tell the user, and switch them with `uptime_alerts` and `alert_email`. For Slack or Discord send `chat_alerts` true: the reply gives the page where the user enters the address themselves. Never ask for that address in the chat.
-6. Status page, if wanted: `uptime_status_page` with `site_id` alone reads it. Show the user what will be public and ask. Publish with `enabled` true, a `slug`, a `title` and `style_id` for the look only after they say yes; if nobody answers, leave it off and say so. An address of their own, a name such as status in front of their domain, goes in `domain`; the reply names the DNS record they must add. The site has to be verified first; if it is not, do what the refusal says.
+6. Status page, if wanted: `uptime_status_page` with `site_id` alone reads it. Show the user what will be public and ask. Publish with `uptime_status_page_set`: `enabled` true, a `slug`, a `title` and `style_id` for the look only after they say yes; if nobody answers, leave it off and say so. An address of their own, a name such as status in front of their domain, goes in `domain`; the reply names the DNS record they must add. The site has to be verified first; if it is not, do what the refusal says.
 7. Domain and certificate: `domain_expiry` with `site_id`.
 8. History: `analytics_report` with `site_id` and `kind` uptime or incidents.
 

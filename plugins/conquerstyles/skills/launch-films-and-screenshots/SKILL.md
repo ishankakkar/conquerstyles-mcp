@@ -23,7 +23,7 @@ A number is the most letters a slot takes. A star marks what must be filled.
 | Google Play | store-play-phone | 1080 x 1920 | screenshot*, title* 44, subtitle 100, caption 26, logo |
 | Google Play | store-feature | 1024 x 500 | title* 40, subtitle 70, screenshot, logo |
 | Product Hunt | store-strip | 1270 x 760 | three screenshots* (left, right, front), title* 50, subtitle 80, site 32, logo |
-| Film title | title-slab | film size, 3.2 s | title* 40, subtitle 60, site 32, logo, screenshot |
+| Film title | title-slab | film size, about 3 s | title* 40, subtitle 60, site 32, logo, screenshot |
 | Film title | title-split | film size, 3 s | title* 36, site 32, logo, screenshot |
 | Film title, lower third | title-lower | film size, 4 s | title* 32, subtitle 60 (or site 32), logo, screenshot |
 | Film caption | caption-lit, caption-block, caption-type | film size, as long as you set | caption* 80, 60, 64; screenshot |
@@ -43,11 +43,65 @@ Film size is 1920 x 1080 or 1080 x 1920; the frame takes the shape of the window
 5. Other way, when the kit cannot be taken: draw the frames yourself as HTML pages at the sizes in the table, from the values in `get_style`: one ground, one accent, the display face large, the product picture as the main thing. Steps 6 to 10 stay the same.
 6. Product pictures: real screens of the user's site or app, with sample data and no personal details. Take them at the size of the frame's screen or larger.
 7. Words: from the user or their site only. One benefit per picture, in the order a new customer needs them. No invented numbers, ratings or awards.
-8. Render each frame at its exact size, following the reference file in this skill's `references` folder.
+8. Render each frame at its exact size, as told below under "Rendering the frames".
 9. Film order: title card, the product doing its one main job, two to four captions over it, end card with the address. Record the product at the film's size. Motion comes from the product and the kit's frames; add no other effects.
 10. Music only if the user supplies it. The film must make sense with the sound off.
 
 If you cannot run a browser, give the user the filled frame pages and say which need rendering. If you have a browser and no way to make a video, make the stills and say so.
+
+## Rendering the frames
+Everything here happens on the user's side. You need a browser that you can steer from a script, and for films a tool that joins pictures into a video. Use what the project or your surroundings already have, and write the short script yourself from the steps below. If one is missing, say so and stop at what can be made without it: store pictures need only the browser.
+
+### One page per frame
+The kit's preview shows all its screens together. To render one, save the package's files at their own paths and write a small page beside its `index` page. The file list in the reply of `get` has the exact name of every file below:
+
+1. The page's root element (html) carries the attribute `data-lm-standalone`, without a value, and the attribute `data-cs-kit` with the value launch-media.
+2. Its head loads four stylesheets in this order: the one named fonts, at the top; the kit's shared one, the only css file in the `shared` folder; the frame's own, in the `screen` folder inside `pieces`, whose name ends with the frame's name, such as store-phone; and the one named tokens, at the top. The tokens come last, because they hold the user's colours and faces.
+3. After them come two style rules of the page's own:
+   - html and body: no margin, 100% wide and high, overflow hidden, and a transparent background marked important. Without that mark the kit's own ground wins, and a caption would cover the film.
+   - the class `lm`: 100vw wide, 100vh high and an automatic aspect ratio, all three marked important.
+4. Its body holds the frame: the `div` with the class `lm` from the frame's own HTML file, which sits beside the frame's stylesheet under the same name. Leave out the `figure` around it and its `figcaption`.
+5. At the end of the body it loads the kit's script, the only js file in the `shared` folder.
+
+These folders are the kit's. A single screen fetched as a piece has its own two files at the top, beside the fonts and the tokens.
+
+Then fill the frame:
+- Slots carry the attribute `data-cs-slot`. Text slots: replace the text. The type fits itself inside the limits in the table above.
+- `screenshot`: set its `src` to the user's picture. `logo`: an `img`, or the name as text.
+- A slot left empty is hidden and the layout closes up.
+- To lay a title or a caption over a recording, take the `src` off its `screenshot` slot. It comes with a sample picture, and left in, that picture covers the film.
+- A caption lasts a little over two seconds as made. To change it, set the attribute `data-lm-dur` on the `lm` element to the length in seconds.
+- The fonts stylesheet loads the faces that come with the package. For each name in the reply's `missing_fonts`, load the user's own font file; without it the frame shows a plain face.
+- If the fonts or pictures do not load when the page is opened as a file, open it through whatever serves pages in the project.
+
+### What the frame tells you
+The kit's script puts three things on the page's global object. Read or call them from your script, through the browser:
+- `__csReady` turns true when the fonts are in and the text is fitted. Wait for it before any picture.
+- `__csDuration` is the length of a timed frame in seconds, and 0 for a still.
+- `__csSeek`, called with a time in seconds, holds every movement and every video in the frame at that moment. It answers when the frame is drawn; wait for the answer.
+
+### A still
+1. Open the page in a window of exactly the frame's size, with a scale of 1.
+2. Wait for `__csReady`.
+3. Save a screenshot as PNG. If a store refuses it for transparency, save it again without an alpha channel.
+
+### A clip
+1. Open the page at the film's size and wait for `__csReady`.
+2. The number of pictures is `__csDuration` times 30.
+3. For each picture, call `__csSeek` with its number divided by 30, wait for the answer, and save a screenshot, numbered in order.
+4. Join the pictures in order at 30 frames a second into an MP4 with H264 video and the pixel format yuv420p, which every phone and store plays. Aim for a quality at which type stays sharp.
+5. For a caption or title that lies over a recording: tell the browser to leave out its white page background when it takes the screenshot, so the pictures keep their transparency. Then lay them over the film as they are, or join them into a format that keeps transparency, such as ProRes 4444.
+
+### The site or app itself
+Step it the same way, so the film never stutters. Work out the page position for each picture first: start slowly, move, end slowly. For each picture set the scroll position without smooth scrolling, wait until the browser has drawn twice, and save a screenshot.
+
+Close cookie banners first, choosing no. Use sample data, and never film a real customer's data. For a phone app, use a screen recording from the simulator or the phone.
+
+### Putting it together
+1. Every part must have the same size, frame rate and pixel format.
+2. Lay each caption over the recording at its own start time, for its own length. Leave at least half a second between two captions.
+3. Join title, recording and end card in that order.
+4. Watch the whole film once, then look at the pictures the self-check asks for.
 
 ## Self-check loop
 1. Open every still at full size: nothing cut off, the right font, the product sharp, the title readable at the width of a phone screen. No sample is left from the kit: its logo and name (Tessel), its address, its "+18% on last year" caption, its app screens.

@@ -9,17 +9,17 @@ Three jobs that share one group of tools, "Analytics and forms", which the user 
 
 ## Forms
 1. `forms` with `action` list. Reuse a form that already fits.
-2. Create: `forms` with `action` create, `kind` (contact, newsletter, waitlist, generic), `name`, `allowed_origins` (the site's address), `success_message`. Never ask for or pass any other service's key. If the user wants Cloudflare Turnstile spam protection, send `human_check` true: the reply gives the page in the ConquerStyles app where they enter their own key; pass it on.
+2. Create: `forms_create` with `kind` (contact, newsletter, waitlist, generic), `name`, `allowed_origins` (the site's address), `success_message`. Never ask for or pass any other service's key. If the user wants Cloudflare Turnstile spam protection, send `human_check` true: the reply gives the page in the ConquerStyles app where they enter their own key; pass it on.
 3. Wire it: `forms` with `action` get and `form_id`. Follow the attribute it names (data-endpoint on a data-cs-form form, or action on the form marked data-cs-slot="form.action") or use its ready HTML form.
 4. Test with one submission that says it is a test, and tell the user first: a contact form mails them, and the test stays in the list. Read it with `form_submissions` (`form_id`, `action` read). Use `status` spam to see held-back posts. `action` export gives CSV.
-5. Self-check: if nothing arrives, check that `allowed_origins` matches the page's address, fix with `forms` `action` update, submit again, read again.
+5. Self-check: if nothing arrives, check that `allowed_origins` matches the page's address, fix with `forms_update`, submit again, read again.
 6. Other way, without `forms`: build the form in the style and send it to what the user already has: their host's own form handling, their email tool's form address, or a route in their app. With none of these, use a plain mail link and say what is missing.
 
 ## Analytics
 1. `analytics_sites` lists the user's sites.
 2. Add one: `create` true with `domain` and `framework` (html, nextjs-app, nextjs-pages, astro, vite, sveltekit, nuxt, remix, gatsby, hugo, jekyll, wordpress, shopify). It returns the exact tag and where to put it; a domain already added comes back as the same site.
 3. Put the tag in the site's code yourself; the owner pastes nothing. Pages from `get`, `get_template` and `build_from_collection` already carry it when the account has a site (the reply's `analytics` says so; send `analytics` off to leave it out). `restyle` does not add it: put it in yourself.
-4. After the site is deployed, `analytics_sites` with `check` true and `site_id` (or `domain`): the reply says receiving, tag_found or not_found, with the reason. Fix a not_found (the tag is missing from the live page's head) and check again.
+4. After the site is deployed, `analytics_check_install` with `site_id` (or `domain`): the reply says receiving, tag_found or not_found, with the reason. Fix a not_found (the tag is missing from the live page's head) and check again.
 5. Once visitors arrive: `analytics_report` with `site_id` (starts with cs_), `kind` summary and `period`. The tool lists the other kinds (pages, sources, events, funnel with `steps`, sections): take the one that answers the question.
 6. What to fix: `analytics_insights` with `site_id`. Give the top findings in plain words.
 7. Self-check: if the report is empty, confirm the tag is in the head of the live page, then read `analytics_report` with `kind` realtime.

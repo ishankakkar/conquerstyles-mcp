@@ -32,6 +32,15 @@ Launch and after
 - **uptime-and-status-page**: a warning when your site is down, and a public status page
 - **ship-an-app**: updates, paid keys, flags and beta testers for desktop and phone apps
 
+## What its tools can do in your name
+They work in your ConquerStyles account. Tools that change something are separate from tools that only read.
+- **Save and change:** styles, collections and private items, and the settings of your forms, analytics, uptime checks and apps.
+- **Send:** an email that invites a person to test your app, an email with a paid key to a buyer, alerts to you, and feedback to our team.
+- **Publish:** a hosted form, a public status page, a share page of a style, a new release of your app, and a piece you submit to our community library.
+- **Delete:** a saved style, an uptime check with its history, and a flag of an app. This cannot be undone.
+- **Change access:** end a tester's access, revoke a paid key, add or remove the people who manage a team's keys, and pause or withdraw an app release.
+- **Spend:** taking a piece uses credits of your plan. Larger items are asked about first unless you turned that off. No tool charges a card or moves money.
+
 ## Plans
 You need a ConquerStyles account. What each plan holds and costs is on the pricing page of the ConquerStyles website. Ask your AI what your account has: the server answers that, never the plugin.
 
